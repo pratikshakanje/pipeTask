@@ -1,0 +1,32 @@
+<div class="container mt-5">
+  <div class="row">
+    <div class="col-md-4 mb-4" *ngFor="let players of playersArr">
+      <div class="card h-100">
+
+        <div class="card-header bg-dark text-white">
+          <h2>{{players.playerName | uppercase}}</h2>
+        </div>
+
+        <div class="card-body bg-light">
+          <h4>Country: {{players.country | titlecase}}</h4>
+          <h5>Team: {{players.team | titlecase}} </h5>
+            <h5>Age: {{players.age}}</h5>
+        </div>
+
+        <div class="card-footer bg-dark text-white">
+          <h5>Net Worth: {{players.netWorth}} Crore</h5>
+        </div>
+
+      </div>
+    </div>
+  </div>
+</div>
+
+
+<div class="container">
+  <div class="row">
+    <div class="col-md-12">
+      <p class="alert alert-info">{{title | summary}}</p>
+    </div>
+  </div>
+</div>
